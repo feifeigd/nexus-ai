@@ -12,10 +12,10 @@
   },
   "dependencies": {
     "@ag-ui/client": "1.0.2",
-    "@copilotkit/runtime": "1.83.0"
+    "@copilotkit/runtime": "1.90.2"
   },
   "devDependencies": {
-    "@types/node": "^26.6.6",
+    "@types/node": "^26.6.11",
     "tsx": "^4.21.0",
     "typescript": "^5.9.3"
   },
